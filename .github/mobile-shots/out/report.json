@@ -50,8 +50,13 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
+  "duo-inner-landscape__projects-in-view__before": [
+   0,
+   0
+  ],
   "duo-inner-landscape__home__after": {
    "vw": 951,
    "vh": 540,
@@ -80,8 +85,13 @@
    "smallTap": [],
    "tinyFonts": [
     11
-   ]
+   ],
+   "jsErrors": []
   },
+  "duo-inner-landscape__projects-in-view__after": [
+   1,
+   1
+  ],
   "duo-inner-landscape__essay__before": {
    "vw": 951,
    "vh": 540,
@@ -110,7 +120,8 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "duo-inner-landscape__essay__after": {
    "vw": 951,
@@ -128,7 +139,8 @@
     3336
    ],
    "smallTap": [],
-   "tinyFonts": []
+   "tinyFonts": [],
+   "jsErrors": []
   },
   "duo-inner-portrait__home__before": {
    "vw": 669,
@@ -174,37 +186,39 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "duo-inner-portrait__home__after": {
    "vw": 669,
    "vh": 820,
    "dpr": 3,
    "overflowX": 0,
-   "pageH": 3284,
+   "pageH": 3292,
    "navH": 47,
    "bio": [
     24,
     169,
     329,
-    492
+    500
    ],
    "phone": [
     377,
-    169,
+    173,
     268,
     492
    ],
    "main": [
     24,
-    697,
+    705,
     621,
     2563
    ],
    "smallTap": [],
    "tinyFonts": [
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "duo-inner-portrait__essay__before": {
    "vw": 669,
@@ -234,7 +248,8 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "duo-inner-portrait__essay__after": {
    "vw": 669,
@@ -252,7 +267,8 @@
     3451
    ],
    "smallTap": [],
-   "tinyFonts": []
+   "tinyFonts": [],
+   "jsErrors": []
   },
   "duo-outer__home__before": {
    "vw": 466,
@@ -294,7 +310,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "duo-outer__home__after": {
    "vw": 466,
@@ -325,7 +342,8 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "iphone-pro-max__home__before": {
    "vw": 430,
@@ -367,7 +385,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "iphone-pro-max__home__after": {
    "vw": 430,
@@ -398,7 +417,8 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "iphone__home__before": {
    "vw": 393,
@@ -440,8 +460,13 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
+  "iphone__projects-in-view__before": [
+   0,
+   0
+  ],
   "iphone__home__after": {
    "vw": 393,
    "vh": 660,
@@ -471,8 +496,13 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
+  "iphone__projects-in-view__after": [
+   1,
+   1
+  ],
   "iphone__essay__before": {
    "vw": 393,
    "vh": 660,
@@ -497,7 +527,8 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "iphone__essay__after": {
    "vw": 393,
@@ -515,7 +546,8 @@
     4484
    ],
    "smallTap": [],
-   "tinyFonts": []
+   "tinyFonts": [],
+   "jsErrors": []
   },
   "iphone-se__home__before": {
    "vw": 375,
@@ -557,7 +589,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "iphone-se__home__after": {
    "vw": 375,
@@ -588,7 +621,8 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "ipad-portrait__home__before": {
    "vw": 820,
@@ -634,7 +668,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "ipad-portrait__home__after": {
    "vw": 820,
@@ -664,7 +699,8 @@
    "smallTap": [],
    "tinyFonts": [
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "desktop-1440__home__before": {
    "vw": 1440,
@@ -714,7 +750,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "desktop-1440__home__after": {
    "vw": 1440,
@@ -764,7 +801,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "desktop-1440__essay__before": {
    "vw": 1440,
@@ -794,7 +832,8 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "desktop-1440__essay__after": {
    "vw": 1440,
@@ -824,7 +863,8 @@
    "tinyFonts": [
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "desktop-1100__home__before": {
    "vw": 1100,
@@ -874,7 +914,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "desktop-1100__home__after": {
    "vw": 1100,
@@ -924,7 +965,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "desktop-1024__home__before": {
    "vw": 1024,
@@ -973,7 +1015,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   },
   "desktop-1024__home__after": {
    "vw": 1024,
@@ -1022,7 +1065,8 @@
     10,
     10.5,
     11
-   ]
+   ],
+   "jsErrors": []
   }
  }
 }
