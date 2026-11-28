@@ -35,11 +35,11 @@ jobs:
           curl -sf http://127.0.0.1:8081/navportfolio/ > /dev/null
           curl -sf http://127.0.0.1:8082/navportfolio/ > /dev/null
       - name: Take screenshots
-        run: cp after/navportfolio/.github/mobile-shots/shots.mjs harness/ && cd harness && node shots.mjs ../shots
+        run: cp after/navportfolio/.github/mobile-shots/shots.mjs harness/ && cd harness && KEEP_BEFORE=../after/navportfolio/.github/mobile-shots/out node shots.mjs ../shots
       - name: Save screenshots to this branch
         run: |
           cd after/navportfolio
-          rm -rf .github/mobile-shots/out && mkdir -p .github/mobile-shots/out
+          mkdir -p .github/mobile-shots/out && rm -f .github/mobile-shots/out/*__after.jpg .github/mobile-shots/out/report.json
           cp ../../shots/* .github/mobile-shots/out/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

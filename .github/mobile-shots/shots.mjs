@@ -45,15 +45,14 @@ async function emulateTouch(page) {
   });
   await page.addInitScript(() => {
     const orig = window.matchMedia.bind(window);
+    const fake = (q, matches) => ({
+      matches, media: q, onchange: null,
+      addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {},
+      dispatchEvent() { return false; },
+    });
     window.matchMedia = (q) => {
-      if (/\(hover:\s*none\)|\(pointer:\s*coarse\)/.test(q)) {
-        const m = orig('all');
-        return Object.assign(Object.create(Object.getPrototypeOf(m)), { matches: true, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
-      }
-      if (/\(hover:\s*hover\)|\(pointer:\s*fine\)/.test(q)) {
-        const m = orig('not all');
-        return Object.assign(Object.create(Object.getPrototypeOf(m)), { matches: false, media: q, addEventListener() {}, removeEventListener() {}, addListener() {}, removeListener() {} });
-      }
+      if (/\(hover:\s*none\)|\(pointer:\s*coarse\)/.test(q)) return fake(q, true);
+      if (/\(hover:\s*hover\)|\(pointer:\s*fine\)/.test(q)) return fake(q, false);
       return orig(q);
     };
   });
@@ -125,12 +124,16 @@ for (const [dev, d] of Object.entries(DEVICES)) {
     for (const [which, base] of Object.entries(SITES)) {
       const ctx = await browser.newContext({ ...d.ctx, reducedMotion: 'reduce' });
       const page = await ctx.newPage();
+      const errors = [];
+      page.on('pageerror', (e) => errors.push(String(e.message || e).slice(0, 160)));
       if (d.touchscreen) await emulateTouch(page);
       await page.goto(base + path, { waitUntil: 'networkidle' });
       await walk(page);
       const tag = `${dev}__${pageName}__${which}`;
-      await page.screenshot({ path: `${OUT}/${tag}.jpg`, fullPage: true, scale: 'css', type: 'jpeg', quality: 72 });
+      const keep = process.env.KEEP_BEFORE && which === 'before' && fs.existsSync(`${process.env.KEEP_BEFORE}/${tag}.jpg`);
+      if (!keep) await page.screenshot({ path: `${OUT}/${tag}.jpg`, fullPage: true, scale: 'css', type: 'jpeg', quality: 72 });
       report[tag] = await page.evaluate(metrics);
+      report[tag].jsErrors = errors;
       if (!d.touchscreen) {
         // layout-only render (animated canvases hidden) for an exact compare
         await page.addStyleTag({ content: 'canvas,#dither-backdrop-wrap{visibility:hidden!important}' });
@@ -142,6 +145,9 @@ for (const [dev, d] of Object.entries(DEVICES)) {
         await page.evaluate(() => document.querySelector('#projects').scrollIntoView({ block: 'start' }));
         await page.waitForTimeout(900);
         await page.screenshot({ path: `${OUT}/${dev}__projects-in-view__${which}.jpg`, scale: 'css', type: 'jpeg', quality: 80 });
+        report[`${dev}__projects-in-view__${which}`] = await page.evaluate(() =>
+          [...document.querySelectorAll('#projects canvas[data-dither-canvas]')].map((c) => c.__dither && c.__dither.targetHover)
+        );
       }
       await ctx.close();
     }
