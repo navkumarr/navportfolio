@@ -1,0 +1,1028 @@
+{
+ "desktopCompare": {
+  "desktop-1440__home": "IDENTICAL",
+  "desktop-1440__essay": "IDENTICAL",
+  "desktop-1100__home": "IDENTICAL",
+  "desktop-1024__home": "IDENTICAL"
+ },
+ "report": {
+  "duo-inner-landscape__home__before": {
+   "vw": 951,
+   "vh": 540,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 3503,
+   "navH": 46,
+   "bio": [
+    24,
+    168,
+    903,
+    296
+   ],
+   "phone": [
+    24,
+    488,
+    903,
+    492
+   ],
+   "main": [
+    24,
+    1040,
+    903,
+    2438
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "GitHub ↗ 427x31",
+    "LinkedIn ↗ 427x31",
+    "Email ↗ 427x31",
+    "Resume ↗ 427x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "duo-inner-landscape__home__after": {
+   "vw": 951,
+   "vh": 540,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 3179,
+   "navH": 47,
+   "bio": [
+    24,
+    169,
+    611,
+    492
+   ],
+   "phone": [
+    659,
+    169,
+    268,
+    492
+   ],
+   "main": [
+    24,
+    697,
+    903,
+    2458
+   ],
+   "smallTap": [],
+   "tinyFonts": [
+    11
+   ]
+  },
+  "duo-inner-landscape__essay__before": {
+   "vw": 951,
+   "vh": 540,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 3375,
+   "navH": 46,
+   "bio": null,
+   "phone": null,
+   "main": [
+    126,
+    46,
+    700,
+    3329
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "← Back to Portfolio 159x26"
+   ],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "duo-inner-landscape__essay__after": {
+   "vw": 951,
+   "vh": 540,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 3383,
+   "navH": 47,
+   "bio": null,
+   "phone": null,
+   "main": [
+    126,
+    47,
+    700,
+    3336
+   ],
+   "smallTap": [],
+   "tinyFonts": []
+  },
+  "duo-inner-portrait__home__before": {
+   "vw": 669,
+   "vh": 820,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 3628,
+   "navH": 79,
+   "bio": [
+    24,
+    201,
+    621,
+    320
+   ],
+   "phone": [
+    24,
+    545,
+    621,
+    492
+   ],
+   "main": [
+    24,
+    1097,
+    621,
+    2507
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "GitHub ↗ 286x31",
+    "LinkedIn ↗ 286x31",
+    "Email ↗ 286x31",
+    "Resume ↗ 286x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "duo-inner-portrait__home__after": {
+   "vw": 669,
+   "vh": 820,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 3284,
+   "navH": 47,
+   "bio": [
+    24,
+    169,
+    329,
+    492
+   ],
+   "phone": [
+    377,
+    169,
+    268,
+    492
+   ],
+   "main": [
+    24,
+    697,
+    621,
+    2563
+   ],
+   "smallTap": [],
+   "tinyFonts": [
+    11
+   ]
+  },
+  "duo-inner-portrait__essay__before": {
+   "vw": 669,
+   "vh": 820,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 3522,
+   "navH": 79,
+   "bio": null,
+   "phone": null,
+   "main": [
+    0,
+    79,
+    669,
+    3443
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "← Back to Portfolio 159x26"
+   ],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "duo-inner-portrait__essay__after": {
+   "vw": 669,
+   "vh": 820,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 3498,
+   "navH": 47,
+   "bio": null,
+   "phone": null,
+   "main": [
+    0,
+    47,
+    669,
+    3451
+   ],
+   "smallTap": [],
+   "tinyFonts": []
+  },
+  "duo-outer__home__before": {
+   "vw": 466,
+   "vh": 590,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 4701,
+   "navH": 46,
+   "bio": [
+    16,
+    156,
+    434,
+    344
+   ],
+   "phone": [
+    16,
+    524,
+    434,
+    492
+   ],
+   "main": [
+    16,
+    1076,
+    434,
+    3601
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "GitHub ↗ 192x31",
+    "LinkedIn ↗ 192x31",
+    "Email ↗ 192x31",
+    "Resume ↗ 192x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "duo-outer__home__after": {
+   "vw": 466,
+   "vh": 590,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 4847,
+   "navH": 47,
+   "bio": [
+    16,
+    157,
+    434,
+    370
+   ],
+   "phone": [
+    16,
+    551,
+    434,
+    492
+   ],
+   "main": [
+    16,
+    1103,
+    434,
+    3721
+   ],
+   "smallTap": [],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "iphone-pro-max__home__before": {
+   "vw": 430,
+   "vh": 740,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 4936,
+   "navH": 46,
+   "bio": [
+    16,
+    156,
+    398,
+    368
+   ],
+   "phone": [
+    16,
+    548,
+    398,
+    492
+   ],
+   "main": [
+    16,
+    1100,
+    398,
+    3812
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "GitHub ↗ 174x31",
+    "LinkedIn ↗ 174x31",
+    "Email ↗ 174x31",
+    "Resume ↗ 174x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "iphone-pro-max__home__after": {
+   "vw": 430,
+   "vh": 740,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 5042,
+   "navH": 47,
+   "bio": [
+    16,
+    157,
+    398,
+    394
+   ],
+   "phone": [
+    16,
+    575,
+    398,
+    492
+   ],
+   "main": [
+    16,
+    1127,
+    398,
+    3892
+   ],
+   "smallTap": [],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "iphone__home__before": {
+   "vw": 393,
+   "vh": 660,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 4998,
+   "navH": 46,
+   "bio": [
+    16,
+    156,
+    361,
+    368
+   ],
+   "phone": [
+    16,
+    548,
+    361,
+    492
+   ],
+   "main": [
+    16,
+    1100,
+    361,
+    3873
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "GitHub ↗ 156x31",
+    "LinkedIn ↗ 156x31",
+    "Email ↗ 156x31",
+    "Resume ↗ 156x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "iphone__home__after": {
+   "vw": 393,
+   "vh": 660,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 5079,
+   "navH": 47,
+   "bio": [
+    16,
+    157,
+    361,
+    394
+   ],
+   "phone": [
+    16,
+    575,
+    361,
+    492
+   ],
+   "main": [
+    16,
+    1127,
+    361,
+    3929
+   ],
+   "smallTap": [],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "iphone__essay__before": {
+   "vw": 393,
+   "vh": 660,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 4522,
+   "navH": 46,
+   "bio": null,
+   "phone": null,
+   "main": [
+    0,
+    46,
+    393,
+    4475
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "← Back to Portfolio 159x26"
+   ],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "iphone__essay__after": {
+   "vw": 393,
+   "vh": 660,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 4531,
+   "navH": 47,
+   "bio": null,
+   "phone": null,
+   "main": [
+    0,
+    47,
+    393,
+    4484
+   ],
+   "smallTap": [],
+   "tinyFonts": []
+  },
+  "iphone-se__home__before": {
+   "vw": 375,
+   "vh": 548,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 5099,
+   "navH": 46,
+   "bio": [
+    16,
+    156,
+    343,
+    368
+   ],
+   "phone": [
+    16,
+    548,
+    343,
+    492
+   ],
+   "main": [
+    16,
+    1100,
+    343,
+    3975
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "GitHub ↗ 147x31",
+    "LinkedIn ↗ 147x31",
+    "Email ↗ 147x31",
+    "Resume ↗ 147x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "iphone-se__home__after": {
+   "vw": 375,
+   "vh": 548,
+   "dpr": 3,
+   "overflowX": 0,
+   "pageH": 5212,
+   "navH": 47,
+   "bio": [
+    16,
+    157,
+    343,
+    394
+   ],
+   "phone": [
+    16,
+    575,
+    343,
+    492
+   ],
+   "main": [
+    16,
+    1127,
+    343,
+    4061
+   ],
+   "smallTap": [],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "ipad-portrait__home__before": {
+   "vw": 820,
+   "vh": 1100,
+   "dpr": 2,
+   "overflowX": 0,
+   "pageH": 3492,
+   "navH": 46,
+   "bio": [
+    24,
+    168,
+    772,
+    296
+   ],
+   "phone": [
+    24,
+    488,
+    772,
+    492
+   ],
+   "main": [
+    24,
+    1040,
+    772,
+    2428
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "GitHub ↗ 361x31",
+    "LinkedIn ↗ 361x31",
+    "Email ↗ 361x31",
+    "Resume ↗ 361x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "ipad-portrait__home__after": {
+   "vw": 820,
+   "vh": 1100,
+   "dpr": 2,
+   "overflowX": 0,
+   "pageH": 3168,
+   "navH": 47,
+   "bio": [
+    24,
+    169,
+    480,
+    492
+   ],
+   "phone": [
+    528,
+    169,
+    268,
+    492
+   ],
+   "main": [
+    24,
+    697,
+    772,
+    2447
+   ],
+   "smallTap": [],
+   "tinyFonts": [
+    11
+   ]
+  },
+  "desktop-1440__home__before": {
+   "vw": 1440,
+   "vh": 900,
+   "dpr": 1,
+   "overflowX": 0,
+   "pageH": 2636,
+   "navH": 46,
+   "bio": [
+    174,
+    176,
+    368,
+    425
+   ],
+   "phone": [
+    174,
+    625,
+    368,
+    492
+   ],
+   "main": [
+    582,
+    176,
+    684,
+    2428
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "Experience 81x26",
+    "Projects 68x26",
+    "Writing 62x26",
+    "Background 81x26",
+    "GitHub ↗ 159x31",
+    "LinkedIn ↗ 159x31",
+    "Email ↗ 159x31",
+    "Resume ↗ 159x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "desktop-1440__home__after": {
+   "vw": 1440,
+   "vh": 900,
+   "dpr": 1,
+   "overflowX": 0,
+   "pageH": 2636,
+   "navH": 46,
+   "bio": [
+    174,
+    176,
+    368,
+    425
+   ],
+   "phone": [
+    174,
+    625,
+    368,
+    492
+   ],
+   "main": [
+    582,
+    176,
+    684,
+    2428
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "Experience 81x26",
+    "Projects 68x26",
+    "Writing 62x26",
+    "Background 81x26",
+    "GitHub ↗ 159x31",
+    "LinkedIn ↗ 159x31",
+    "Email ↗ 159x31",
+    "Resume ↗ 159x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "desktop-1440__essay__before": {
+   "vw": 1440,
+   "vh": 900,
+   "dpr": 1,
+   "overflowX": 0,
+   "pageH": 3375,
+   "navH": 46,
+   "bio": null,
+   "phone": null,
+   "main": [
+    370,
+    46,
+    700,
+    3329
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "← Back to Portfolio 159x26"
+   ],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "desktop-1440__essay__after": {
+   "vw": 1440,
+   "vh": 900,
+   "dpr": 1,
+   "overflowX": 0,
+   "pageH": 3375,
+   "navH": 46,
+   "bio": null,
+   "phone": null,
+   "main": [
+    370,
+    46,
+    700,
+    3329
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "← Back to Portfolio 159x26"
+   ],
+   "tinyFonts": [
+    10.5,
+    11
+   ]
+  },
+  "desktop-1100__home__before": {
+   "vw": 1100,
+   "vh": 800,
+   "dpr": 1,
+   "overflowX": 0,
+   "pageH": 2650,
+   "navH": 46,
+   "bio": [
+    24,
+    176,
+    368,
+    425
+   ],
+   "phone": [
+    24,
+    625,
+    368,
+    492
+   ],
+   "main": [
+    432,
+    176,
+    644,
+    2441
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "Experience 81x26",
+    "Projects 68x26",
+    "Writing 62x26",
+    "Background 81x26",
+    "GitHub ↗ 159x31",
+    "LinkedIn ↗ 159x31",
+    "Email ↗ 159x31",
+    "Resume ↗ 159x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "desktop-1100__home__after": {
+   "vw": 1100,
+   "vh": 800,
+   "dpr": 1,
+   "overflowX": 0,
+   "pageH": 2650,
+   "navH": 46,
+   "bio": [
+    24,
+    176,
+    368,
+    425
+   ],
+   "phone": [
+    24,
+    625,
+    368,
+    492
+   ],
+   "main": [
+    432,
+    176,
+    644,
+    2441
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "Experience 81x26",
+    "Projects 68x26",
+    "Writing 62x26",
+    "Background 81x26",
+    "GitHub ↗ 159x31",
+    "LinkedIn ↗ 159x31",
+    "Email ↗ 159x31",
+    "Resume ↗ 159x31",
+    "BadgerBase ↗ 116x29",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "desktop-1024__home__before": {
+   "vw": 1024,
+   "vh": 768,
+   "dpr": 1,
+   "overflowX": 0,
+   "pageH": 2788,
+   "navH": 46,
+   "bio": [
+    24,
+    176,
+    342,
+    457
+   ],
+   "phone": [
+    24,
+    657,
+    342,
+    492
+   ],
+   "main": [
+    406,
+    176,
+    594,
+    2579
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "Experience 81x26",
+    "Projects 68x26",
+    "Writing 62x26",
+    "Background 81x26",
+    "GitHub ↗ 146x31",
+    "LinkedIn ↗ 146x31",
+    "Email ↗ 146x31",
+    "Resume ↗ 146x31",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  },
+  "desktop-1024__home__after": {
+   "vw": 1024,
+   "vh": 768,
+   "dpr": 1,
+   "overflowX": 0,
+   "pageH": 2788,
+   "navH": 46,
+   "bio": [
+    24,
+    176,
+    342,
+    457
+   ],
+   "phone": [
+    24,
+    657,
+    342,
+    492
+   ],
+   "main": [
+    406,
+    176,
+    594,
+    2579
+   ],
+   "smallTap": [
+    "Abhinav Kumar 130x25",
+    "Experience 82x23",
+    "Projects 69x23",
+    "Writing 62x23",
+    "Background 82x23",
+    "Resume ↗ 71x25",
+    "Cappuccino 84x25",
+    "Experience 81x26",
+    "Projects 68x26",
+    "Writing 62x26",
+    "Background 81x26",
+    "GitHub ↗ 146x31",
+    "LinkedIn ↗ 146x31",
+    "Email ↗ 146x31",
+    "Resume ↗ 146x31",
+    "Piles ↗ 59x29"
+   ],
+   "tinyFonts": [
+    10,
+    10.5,
+    11
+   ]
+  }
+ }
+}
