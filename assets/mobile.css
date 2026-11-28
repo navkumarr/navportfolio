@@ -1,0 +1,136 @@
+/*
+ * Phone and foldable tuning (iPhone, iPhone Duo inner + outer screens).
+ * Loaded after the main stylesheet. Every rule here is either scoped to
+ * touchscreens or to widths below 1024px, or resolves to the same value
+ * as before on a desktop, so the desktop layout is unchanged.
+ */
+
+/* ---------- 1. Safe areas (notch, Dynamic Island, home bar) ----------
+ * The viewport now uses viewport-fit=cover so the backdrop runs edge to
+ * edge in landscape; these keep the content itself inside the safe area.
+ * env() is 0 on desktops, so the paddings below equal px-4 / sm:px-6. */
+.ak-gutter {
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+}
+@media (min-width: 40rem) {
+  .ak-gutter {
+    padding-left: max(1.5rem, env(safe-area-inset-left));
+    padding-right: max(1.5rem, env(safe-area-inset-right));
+  }
+}
+body {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* ---------- 2. Foldable / tablet widths (660px to 1023px) ----------
+ * The iPhone Duo's inner screen is 669pt wide in portrait and 951pt in
+ * landscape, which used to fall into a stretched single column with the
+ * phone toy alone under a very wide bio card. Put the bio card and the
+ * phone side by side instead. Below 660px and from 1024px up nothing
+ * changes. */
+@media (min-width: 41.25rem) and (max-width: 63.99rem) {
+  .ak-rail {
+    display: flex;
+    align-items: stretch;
+    gap: 1.5rem;
+  }
+  .ak-rail > * {
+    margin-block: 0;
+  }
+  .ak-bio {
+    flex: 1 1 0%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .ak-bio > p:last-of-type {
+    align-self: flex-start;
+    margin-bottom: 1rem;
+  }
+  /* links sit at the bottom of the card, level with the phone's base */
+  .ak-bio > :last-child {
+    margin-top: auto;
+  }
+  .ak-rail > [data-dither-phone] {
+    flex: 0 0 auto;
+    align-self: center;
+  }
+}
+
+/* The four section links in the top bar no longer fit beside the name,
+ * Resume and theme buttons below 768px and wrapped onto a second line.
+ * Hide them there like on phones (from 768px up they show as before). */
+@media (min-width: 40rem) and (max-width: 47.99rem) {
+  .ak-section-links,
+  .ak-section-divider {
+    display: none;
+  }
+}
+
+/* ---------- 3. Touchscreens ---------- */
+@media (pointer: coarse) {
+  /* The smallest mono labels go up one notch so they stay readable at
+   * phone pixel density (the toy phone keeps its miniature sizes). */
+  .text-\[10px\]:not([data-dither-phone] *) {
+    font-size: 11px;
+  }
+  .text-\[10\.5px\]:not([data-dither-phone] *):not(.ak-banner-tags):not(.ak-banner-tags *) {
+    font-size: 11.5px;
+  }
+  .text-\[11px\]:not([data-dither-phone] *) {
+    font-size: 12px;
+  }
+  .text-\[11\.5px\]:not([data-dither-phone] *) {
+    font-size: 12.5px;
+  }
+
+  /* Finger-sized hit areas without changing how the top bar looks. */
+  nav[aria-label="Primary Navigation"] a,
+  nav[aria-label="Primary Navigation"] button,
+  .ak-tap {
+    position: relative;
+  }
+  nav[aria-label="Primary Navigation"] a::after,
+  nav[aria-label="Primary Navigation"] button::after,
+  .ak-tap::after {
+    content: "";
+    position: absolute;
+    inset: -10px -2px;
+  }
+
+  /* GitHub / LinkedIn / Email / Resume and the writing page buttons */
+  .ak-bio a.flex,
+  .ak-touch-44 {
+    min-height: 44px;
+  }
+
+  /* iOS zooms the page when a text field under 16px is focused. */
+  [data-phone-input] {
+    font-size: 16px;
+  }
+}
+
+/* Banner tags: bigger only where there is room for them on one line. */
+@media (pointer: coarse) and (min-width: 40rem) {
+  .ak-banner-tags .text-\[10\.5px\],
+  .ak-banner-tags.text-\[10\.5px\] {
+    font-size: 11.5px;
+  }
+}
+
+/* ---------- 4. No hover on touch ----------
+ * Project images used to reveal their colors only on mouse hover. On
+ * touchscreens they now reveal while they are on screen (mobile.js), and
+ * the caption says so. */
+.ak-touch-copy {
+  display: none;
+}
+@media (hover: none) {
+  .ak-hover-copy {
+    display: none;
+  }
+  .ak-touch-copy {
+    display: inline;
+  }
+}
