@@ -1,0 +1,40 @@
+name: Mobile screenshots (preview branch only)
+on:
+  push:
+    branches: [claude/project-thread-78nupi]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: after/navportfolio
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          path: before/navportfolio
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright
+        run: |
+          mkdir harness && cd harness && npm init -y >/dev/null && npm i playwright@1.63.0 http-server@14
+          npx playwright install --with-deps webkit chromium
+      - name: Serve both copies
+        run: |
+          (cd harness && nohup npx http-server ../before -p 8081 -c-1 -s > /dev/null 2>&1 &)
+          (cd harness && nohup npx http-server ../after -p 8082 -c-1 -s > /dev/null 2>&1 &)
+          sleep 3
+          curl -sf http://127.0.0.1:8081/navportfolio/ > /dev/null
+          curl -sf http://127.0.0.1:8082/navportfolio/ > /dev/null
+      - name: Take screenshots
+        run: cp after/navportfolio/.github/mobile-shots/shots.mjs harness/ && cd harness && node shots.mjs ../shots
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mobile-shots
+          path: shots
+          retention-days: 7
